@@ -12,7 +12,7 @@ def rectangle(matrix: list[list[float]],  row_start: int,  row_stop: int, column
 def replace_rectangle(matrix: list[list[float]],row_start: int,row_stop: int,\
 column_start: int,column_stop: int,value: float) -> list[list[float]]:
     arr = np.array(matrix, dtype=float)
-    new_arr = original_array.copy()
+    new_arr = arr.copy()
     new_arr[row_start:row_stop, column_start:column_stop] = value
     return new_arr.tolist()
 
@@ -41,7 +41,7 @@ def solve_system(matrix: list[list[float]], vector: list[float]) -> list[float]:
     coeff = np.array(matrix, dtype=float)
     right = np.array(vector, dtype=float)
     s = np.linalg.solve(coeff, right)
-    round_s = np.round(solution, 6)
+    round_s = np.round(s, 6)
     return round_s.tolist()
 
 
