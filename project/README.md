@@ -54,4 +54,4 @@ python src/main.py
 - `charts/` — сохранённые графики;
 - `report.md` — выводы;
 - `dashboard/LINK.txt` — место для публичной ссылки на Yandex DataLens;
-- `dashboard/dashboard.png` — скриншот дашборда.
+- `dashboard/dashboard.png` — скриншот дашборда
